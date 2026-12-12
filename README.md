@@ -1,4 +1,4 @@
-# Hostinger Coupon Codes 2026: Save 83% On Hosting, Domains & Renewals
+# Hostinger Coupon Codes 2026: Get 83% OFF on Hosting, Domains & Renewals
 
 <img width="1920" height="556" alt="Hostinger Coupon Codes 2026" src="https://github.com/user-attachments/assets/540016da-a3f2-4819-b4f5-b4e7921cb18a" 
   />
